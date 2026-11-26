@@ -1,0 +1,48 @@
+{
+  "brand": "Rumah Bersih ID",
+  "version": "1.0.0",
+  "palette": {
+    "primary": {
+      "name": "Emerald Clean Green",
+      "hex": "#0F9D58",
+      "rgb": "rgb(15, 157, 88)",
+      "usage": "Warna utama brand, logo, highlight headline, tombol CTA utama"
+    },
+    "secondary": {
+      "name": "Fresh Aqua Cyan",
+      "hex": "#00BCD4",
+      "rgb": "rgb(0, 188, 212)",
+      "usage": "Aksen kesegaran, ikon air/busa higienis, badge benefit"
+    },
+    "accent": {
+      "name": "Vibrant Clean Mint",
+      "hex": "#00E676",
+      "rgb": "rgb(0, 230, 118)",
+      "usage": "Badge promo, stiker '100% Ampuh', stiker 'Bisa COD'"
+    },
+    "warning_attention": {
+      "name": "Safety Orange",
+      "hex": "#FF6D00",
+      "rgb": "rgb(255, 109, 0)",
+      "usage": "Peringatan sebelum-sesudah, penawaran terbatas/scarcity promo"
+    },
+    "neutral_dark": {
+      "name": "Deep Slate Navy",
+      "hex": "#1A2530",
+      "rgb": "rgb(26, 37, 48)",
+      "usage": "Warna teks judul, background kontras tinggi, card background"
+    },
+    "neutral_light": {
+      "name": "Pure Crisp White",
+      "hex": "#FFFFFF",
+      "rgb": "rgb(255, 255, 255)",
+      "usage": "Latar belakang utama postingan, kartu teks, efek kilau bersih"
+    },
+    "surface": {
+      "name": "Soft Foam Tint",
+      "hex": "#F0F7F4",
+      "rgb": "rgb(240, 247, 244)",
+      "usage": "Warna latar belakang alternatif kartu, carousel slide cards"
+    }
+  }
+}

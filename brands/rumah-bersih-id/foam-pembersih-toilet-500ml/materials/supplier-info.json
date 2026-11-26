@@ -1,0 +1,31 @@
+{
+  "supplier_id": "anekadropship_pg_store",
+  "supplier_name": "PG STORE",
+  "platform": "anekadropship",
+  "product_title_supplier": "[PG STORE] Glow Home Pembersih Toilet Serbaguna – Foam Cleaner Anti Kerak, Jamur, Noda Air, 500ml",
+  "category_supplier": "KEBUTUHAN RUMAH TANGGA",
+  "sku_supplier": "SKU-RAVBUSRE",
+  "stock_realtime": 3185,
+  "sold_social_proof": 9200,
+  "pickup_warehouse": {
+    "sender_name": "Rumah Bersih ID (c/o PG STORE)",
+    "address_line": "Ruko Garden Maisonette Blok C102",
+    "subdistrict": "Cengkareng Timur",
+    "city": "Jakarta Barat",
+    "province": "DKI Jakarta",
+    "postal_code": "11720",
+    "shipping_system": "Pickup"
+  },
+  "logistics": {
+    "couriers": ["JNE", "JNT", "Lion", "SiCepat", "SAP", "ID Express", "SPX"],
+    "weight_kg": 0.5,
+    "dimensions_cm": [7, 7, 23],
+    "volume_weight_kg": 0.19,
+    "billable_weight_kg": 0.5
+  },
+  "pricing": {
+    "dropship_cost_cogs": 26550,
+    "original_supplier_price": 29500,
+    "suggested_selling_price": 47000
+  }
+}

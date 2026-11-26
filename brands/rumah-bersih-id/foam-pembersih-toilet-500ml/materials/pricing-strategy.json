@@ -1,0 +1,43 @@
+# Strategi Penetapan Harga & Unit Economics (Meta Ads & Marketplace)
+
+Dokumen ini disusun untuk memastikan kampanye berbayar (Paid Meta Ads) dan penjualan toko online menghasilkan **ROAS (Return On Ad Spend)** dan profit bersih yang optimal serta terukur.
+
+---
+
+## 1. Analisis Biaya Pokok Penjualan (HPP / COGS)
+- **Harga Dropship Suplai (PG STORE)**: **Rp 26.550**
+- **Estimasi Biaya Tambahan per Transaksi**:
+  - Biaya Admin Gateway / Payment Handling (2%): ~Rp 1.000 - Rp 2.000
+  - Biaya Packaging / Bubble wrap (supplier handle via dropship system)
+  - Biaya Retur COD Risk Buffer (5% dari omzet): ~Rp 3.500
+
+---
+
+## 2. Struktur Penawaran (Offer Architecture)
+
+| Paket Penawaran | Isi | Modal Barang (COGS) | Harga Jual | Laba Kotor (Gross Margin) | Peran dalam Funnel Iklan |
+|---|---|---|---|---|---|
+| **Paket Single (Coba Dulu)** | 1 Botol 500ml | Rp 26.550 | **Rp 49.000** | **Rp 22.450** (45.8%) | *Anchor Price* (Pembanding agar paket bundling terlihat sangat murah) |
+| **Paket Duo Hemat (HERO OFFER)** | 2 Botol 500ml | Rp 53.100 | **Rp 89.000** | **Rp 35.900** (40.3%) | **Fokus Utama Iklan Meta Ads** (Ideal target CPA Rp 15.000 - Rp 20.000) |
+| **Paket Trio Bersih Puas (High AOV)** | 3 Botol 500ml | Rp 79.650 | **Rp 129.000** | **Rp 49.350** (38.3%) | Upsell di checkout page / Retargeting warm audience |
+
+---
+
+## 3. Simulasi Target Meta Ads (Perhitungan ROAS)
+
+### Skenario Penjualan Paket Duo Hemat (Rp 89.000):
+- **Pendapatan Bersih (Revenue)**: Rp 89.000
+- **COGS Barang (2 Botol)**: Rp 53.100
+- **Gross Profit Sebelum Iklan**: Rp 35.900
+- **Target CPA (Cost Per Acquisition)**: Rp 18.000
+- **Profit Bersih per Order**: **Rp 17.900**
+- **Target ROAS**: `Rp 89.000 / Rp 18.000` = **4.94x ROAS** (Sangat sehat dan profitable untuk scaling).
+
+---
+
+## 4. Keunggulan Gudang Asal untuk Ekspedisi
+- **Lokasi Gudang**: Cengkareng Timur, Jakarta Barat (Jabodetabek).
+- **Keuntungan Ongkir**:
+  - Tarif ongkir Jabodetabek sangat murah (Rp 9.000 - Rp 10.000 per kg).
+  - Waktu pengiriman ke Jabodetabek & Jawa Barat hanya 1 - 2 hari kerja (menurunkan tingkat cancel rate COD hingga di bawah 4%).
+  - Dukungan ekspedisi lengkap (J&T, SiCepat, SPX, JNE) memudahkan sinkronisasi nomor resi otomatis ke platform landing page Scalev atau Shopify.

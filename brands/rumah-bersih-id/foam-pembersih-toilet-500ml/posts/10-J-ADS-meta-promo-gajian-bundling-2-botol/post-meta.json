@@ -1,0 +1,21 @@
+{
+  "post_id": "10-J",
+  "title": "Iklan 3 - Promo Bundling 2 Botol Hemat COD",
+  "angle": "Urgency & Bundle Offer (2 Bottles for 89k + COD)",
+  "format": "photo",
+  "media_files": [
+    "promo-2-botol-best-seller.png",
+    "promo-1-botol-single.png",
+    "promo-3-botol-family.png",
+    "banner-diskon-spesial.jpg"
+  ],
+  "is_ad": true,
+  "ad_platform": [
+    "Meta Ads",
+    "Instagram Feed Carousel",
+    "Facebook Feed",
+    "Threads"
+  ],
+  "objective": "Sales / Conversions",
+  "recommended_post_time": "Rabu 12.00 WIB"
+}

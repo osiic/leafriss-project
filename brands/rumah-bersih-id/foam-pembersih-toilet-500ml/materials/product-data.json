@@ -1,0 +1,119 @@
+{
+  "product_id": "158",
+  "sku": "SKU-RAVBUSRE",
+  "product_slug": "foam-pembersih-toilet-500ml",
+  "official_title": "[PG STORE] Glow Home Pembersih Toilet Serbaguna – Foam Cleaner Anti Kerak, Jamur, Noda Air, 500ml",
+  "display_title": "Glow Home Foam Pembersih Serbaguna 500ml (Formula Busa Super Tebal Anti Kerak & Minyak)",
+  "category": "KEBUTUHAN RUMAH TANGGA",
+  "supplier": {
+    "store_name": "PG STORE",
+    "platform": "anekadropship",
+    "origin_address": {
+      "street": "Ruko Garden Maisonette Blok C102",
+      "subdistrict": "Cengkareng Timur",
+      "city": "Jakarta Barat",
+      "province": "DKI Jakarta",
+      "postal_code": "11720"
+    },
+    "shipping_system": "Pickup",
+    "supported_couriers": [
+      "JNT",
+      "JNE",
+      "SiCepat",
+      "SPX",
+      "ID Express",
+      "Lion Parcel",
+      "SAP Express"
+    ],
+    "stock_available": 3185,
+    "total_sold_social_proof": 9200
+  },
+  "physical_specs": {
+    "volume_ml": 500,
+    "net_weight_grams": 500,
+    "gross_weight_grams": 550,
+    "dimensions_cm": {
+      "length": 7,
+      "width": 7,
+      "height": 23
+    }
+  },
+  "pricing_and_economics": {
+    "currency": "IDR",
+    "cogs_dropship_price": 26550,
+    "supplier_normal_price": 29500,
+    "supplier_min_selling_price": 47000,
+    "margin_single_at_min_price": 20450,
+    "margin_percentage_single": "43.5%",
+    "recommended_retail_offers": [
+      {
+        "offer_tier": "Single Trial",
+        "qty": 1,
+        "selling_price": 49000,
+        "gross_profit": 22450,
+        "ad_strategy": "Anchor price / entry offer"
+      },
+      {
+        "offer_tier": "Best Seller Duo (Winning Meta Ads Offer)",
+        "qty": 2,
+        "selling_price": 89000,
+        "total_cogs": 53100,
+        "gross_profit": 35900,
+        "free_shipping_eligible": true,
+        "ad_strategy": "Fokus konversi iklan Meta (Target CPA < Rp 20.000)"
+      },
+      {
+        "offer_tier": "Family Master Clean Trio",
+        "qty": 3,
+        "selling_price": 129000,
+        "total_cogs": 79650,
+        "gross_profit": 49350,
+        "free_shipping_eligible": true,
+        "ad_strategy": "High AOV / Retargeting warm audience"
+      }
+    ]
+  },
+  "core_advantages": [
+    "Busa Super Tebal (Dense Foam): Menempel lebih lama pada permukaan vertikal tanpa cepat mengalir.",
+    "Tanpa Perlu Gosok Keras: Memecah ikatan noda kapur, kerak air, dan minyak secara kimiawi.",
+    "Aroma Segar & Lembut: Tidak menyengat hidung, tidak menimbulkan bau gas pusing.",
+    "Formula 7-in-1 Serbaguna: Aman dan efektif untuk kamar mandi, dapur berminyak, interior mobil, sofa/kain, hingga sepatu."
+  ],
+  "application_areas": [
+    {
+      "area": "Kamar Mandi",
+      "items": "Kloset duduk/jongkok, wastafel porselen, dinding keramik berjamur, shower head, kaca cermin berkerak air."
+    },
+    {
+      "area": "Dapur & Masak",
+      "items": "Kompor gas bertumpuk minyak, exhaust hood, kabinet dapur, backsplash ubin, panci berminyak."
+    },
+    {
+      "area": "Lantai & Keramik",
+      "items": "Nat keramik kusam, lantai teras terkena noda semen/lumut tipis."
+    },
+    {
+      "area": "Sofa & Kain",
+      "items": "Noda tumpahan makanan, cipratan kopi/teh, debu kusam kain pelapis."
+    },
+    {
+      "area": "Interior Mobil",
+      "items": "Dashboard kusam, jok mobil kulit sintetik/fabric, karpet mobil dan doortrim."
+    },
+    {
+      "area": "Perabot Rumah",
+      "items": "Meja makan, kursi plastik/kayu berpernis, lemari es eksterior."
+    },
+    {
+      "area": "Sepatu & Aksesoris",
+      "items": "Midsole sepatu menguning, noda kusam sneakers ringan."
+    }
+  ],
+  "usage_instructions": [
+    "Kocok botol perlahan sebelum digunakan.",
+    "Putar nozzle semprotan ke posisi ON ('\\ /').",
+    "Semprotkan busa tebal merata pada area noda.",
+    "Diamkan selama 1–3 menit (atau 5 menit untuk kerak menahun) agar busa aktif melonggarkan ikatan noda.",
+    "Lap dengan kain basah microfiber atau bilas dengan air bersih hingga kinclong."
+  ]
+}
