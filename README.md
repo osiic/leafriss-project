@@ -34,8 +34,8 @@ leafriss-project/
 │           │   ├── meta-ads-setup-guide.md # Panduan pasang Meta Ads WhatsApp budget 50rb/hari
 │           │   ├── whatsapp-closing-script.md # Skrip closing cepat (/halo, /order, /aman, /kirim, /fu)
 │           │   └── wa-link-generator.md    # Link wa.me otomatis untuk Bio IG & Threads
-│           └── posts/                      # 12 Postingan Terurut (A sampai L) - 100% Media Asli!
-│               ├── JADWAL-POSTING-HARIAN.md# Panduan jadwal 1 hari 1 post jam terbaik
+│           └── posts/                      # 32 Postingan Terurut (01-A sampai 32-AF) - 100% Media Asli!
+│               ├── JADWAL-POSTING-HARIAN.md# Panduan jadwal 32 hari (1 hari 1 post)
 │               ├── meta-schedule-calendar.csv # File kalender posting siap buka di Excel
 │               ├── 01-A-edukasi-teknologi-busa-lp-carousel/     (Carousel 4 Slide Infografik Asli LP)
 │               ├── 02-B-before-after-transformasi-toilet-lp/     (Carousel 4 Slide Before-After Asli LP)
@@ -48,7 +48,8 @@ leafriss-project/
 │               ├── 09-I-snaptik-viral-cleaning-reaction/         (Video Reaction TikTok Viral + Sampul)
 │               ├── 10-J-ADS-meta-promo-gajian-bundling-2-botol/  [IKLAN 3] 4 Foto Asli Bundling 2 Botol Rp 89k
 │               ├── 11-K-panduan-cara-pakai-multi-surface-lp/     (Carousel 4 Slide Multi-Surface 7-in-1 Asli)
-│               └── 12-L-hero-shot-aesthetic-kamar-mandi-bersih/  (Foto Hero Shot Asli Kamar Mandi)
+│               ├── 12-L-hero-shot-aesthetic-kamar-mandi-bersih/  (Foto Hero Shot Asli Kamar Mandi)
+│               └── 13-M s/d 32-AF ...                            (20 Postingan Video & Foto Tambahan — Total 32 Post!)
 └── README.md
 ```
 
