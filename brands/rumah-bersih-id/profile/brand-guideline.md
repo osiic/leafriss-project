@@ -42,8 +42,8 @@ Setiap postingan organik dan materi iklan wajib menerapkan salah satu struktur f
 ---
 
 ## 4. Struktur Hashtag Resmi
-Setiap post organik dan Threads wajib menyertakan kombinasi 4 pilar hashtag:
-1. **Brand Tag**: `#RumahBersihID #SolusiRumahBersih`
+Setiap post organik dan Threads wajib menyertakan **maksimal 5 hashtag** yang dipilih dari kombinasi 4 pilar berikut (agar tidak terdeteksi spam oleh algoritma IG/FB):
+1. **Brand Tag**: `#RumahBersihID`
 2. **Category Tag**: `#PembersihToilet #PembersihKloset #PembersihKerak #PembersihKamarMandi`
 3. **Relatable / Audience Tag**: `#TipsRumahTangga #IbuRumahTangga #KamarMandiBersih #WeekendCleaning`
-4. **Viral / Discovery Tag**: `#RacunBelanja #RacunShopee #LifehackRumah #KinclongSekaligus`
+4. **Viral / Discovery Tag**: `#RacunBelanja #RacunShopee #LifehackRumah #BisaCOD`
