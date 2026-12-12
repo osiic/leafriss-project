@@ -1,26 +1,27 @@
-# Aturan Visual & Tata Letak: Rumah Bersih ID
+# Aturan Visual, Logo & Tata Letak: Rumah Bersih ID
 
-## 1. Rasio Format Konten
-- **Square Feed (1:1 - 1080x1080 px)**: Digunakan untuk Carousel edukasi Instagram, katalog produk, dan single post Facebook.
-- **Vertical Story/Reels (9:16 - 1080x1920 px)**: Digunakan untuk Meta Reels, Stories, TikTok Ads, dan video demonstrasi singkat.
-- **Landscape Feed (1.91:1 - 1200x628 px)**: Alternatif untuk Facebook Desktop Link Ads.
-
----
-
-## 2. Komposisi Visual Postingan
-1. **Zonasi Safe Area (Rule of Thirds)**:
-   - 20% Atas: Hook headline besar dengan badge/stiker penarik perhatian.
-   - 50% Tengah: Visual produk hero shot, proses semprotan busa, atau perbandingan split BEFORE - AFTER.
-   - 30% Bawah: Benefit bullet points + logo Rumah Bersih ID + Badge *"Bisa COD"* & Tombol CTA visual.
-2. **Keterbacaan Kontras (Contrast Ratio)**:
-   - Teks hitam/slate navy pada latar belakang putih/mint terang.
-   - Teks putih tebal dengan drop-shadow tipis jika ditaruh di atas foto kloset/kamar mandi.
-3. **Watermark & Logo Placement**:
-   - Selalu letakkan logo Rumah Bersih ID atau watermark di pojok kiri atas atau kanan atas agar konten tidak mudah dicuri kompetitor.
+## 1. Visual Direction
+- **Gaya Utama**: Simple, Clean & Modern.
+- **Karakter Desain**:
+  - Dominasi warna biru muda (`#1E88E5`, `#7DD3FC`).
+  - Background putih (`#FFFFFF`) dan light blue (`#E6F4FF`).
+  - Layout minimalis dengan elemen visual sederhana (ikon rumah, elemen kilau/sparkle, kurva lembut, sudut membulat).
+  - Foto produk dengan pencahayaan terang dan tampilan bersih yang mudah dipahami.
 
 ---
 
-## 3. Standard Badge Kepercayaan (Trust Badges)
-Setiap materi iklan Meta dan carousel wajib mencantumkan minimal 2 badge:
-- Badge 1: **"BISA COD (Bayar di Tempat)"**
-- Badge 2: **"100% Formula Ampuh"** atau **"Aman Untuk Septic Tank"**
+## 2. Rasio Format Konten
+- **Square Feed & Video (1:1 - 1024x1024 px)**: Standar utama untuk Instagram Feed, Facebook Page, dan video 1:1 (video vertikal 9:16 diposisikan di tengah dengan background `logo.png` yang di-blur agar rapi tanpa bar hitam).
+- **Vertical Story/Reels (9:16 - 1080x1920 px)**: Opsional untuk penempatan khusus Reels/Stories full-screen.
+
+---
+
+## 3. Aturan Penggunaan Logo (`profile/logo.png`)
+- **Variasi Logo**:
+  1. **Primary Logo**: Logo lengkap dengan simbol rumah+daun+sparkle dan nama `Rumah Bersih ID`.
+  2. **Icon Logo**: Simbol utama tanpa teks (`logo.png`), digunakan untuk profil media sosial, favicon, watermark, dan background blur video 1:1.
+  3. **Reversed Logo**: Logo putih untuk digunakan pada background berwarna biru (`#1E88E5`) atau gelap.
+- **Aturan Wajib**:
+  - Gunakan logo dengan proporsi yang benar dan pertahankan warna asli logo.
+  - Pastikan logo memiliki kontras yang cukup dan background yang bersih.
+  - Hindari perubahan bentuk, warna logo, maupun efek berlebihan.

@@ -1,48 +1,38 @@
 {
   "brand": "Rumah Bersih ID",
   "version": "1.0.0",
+  "social_handle": "@rumahbersihid",
+  "tagline": "Rumah lebih bersih, hidup lebih nyaman.",
   "palette": {
     "primary": {
-      "name": "Emerald Clean Green",
-      "hex": "#0F9D58",
-      "rgb": "rgb(15, 157, 88)",
-      "usage": "Warna utama brand, logo, highlight headline, tombol CTA utama"
+      "name": "Primary Blue",
+      "hex": "#1E88E5",
+      "rgb": "rgb(30, 136, 229)",
+      "usage": "Warna utama brand yang merepresentasikan profesionalisme dan kepercayaan"
     },
     "secondary": {
-      "name": "Fresh Aqua Cyan",
-      "hex": "#00BCD4",
-      "rgb": "rgb(0, 188, 212)",
-      "usage": "Aksen kesegaran, ikon air/busa higienis, badge benefit"
-    },
-    "accent": {
-      "name": "Vibrant Clean Mint",
-      "hex": "#00E676",
-      "rgb": "rgb(0, 230, 118)",
-      "usage": "Badge promo, stiker '100% Ampuh', stiker 'Bisa COD'"
-    },
-    "warning_attention": {
-      "name": "Safety Orange",
-      "hex": "#FF6D00",
-      "rgb": "rgb(255, 109, 0)",
-      "usage": "Peringatan sebelum-sesudah, penawaran terbatas/scarcity promo"
-    },
-    "neutral_dark": {
-      "name": "Deep Slate Navy",
-      "hex": "#1A2530",
-      "rgb": "rgb(26, 37, 48)",
-      "usage": "Warna teks judul, background kontras tinggi, card background"
-    },
-    "neutral_light": {
-      "name": "Pure Crisp White",
-      "hex": "#FFFFFF",
-      "rgb": "rgb(255, 255, 255)",
-      "usage": "Latar belakang utama postingan, kartu teks, efek kilau bersih"
+      "name": "Sky Blue",
+      "hex": "#7DD3FC",
+      "rgb": "rgb(125, 211, 252)",
+      "usage": "Memberikan kesan segar, ringan, dan modern"
     },
     "surface": {
-      "name": "Soft Foam Tint",
-      "hex": "#F0F7F4",
-      "rgb": "rgb(240, 247, 244)",
-      "usage": "Warna latar belakang alternatif kartu, carousel slide cards"
+      "name": "Light Blue",
+      "hex": "#E6F4FF",
+      "rgb": "rgb(230, 244, 255)",
+      "usage": "Warna pendukung untuk background dan elemen visual"
+    },
+    "neutral_light": {
+      "name": "White",
+      "hex": "#FFFFFF",
+      "rgb": "rgb(255, 255, 255)",
+      "usage": "Memberikan kesan bersih, minimalis, dan sederhana"
+    },
+    "neutral_dark": {
+      "name": "Deep Navy Text",
+      "hex": "#0F3D6E",
+      "rgb": "rgb(15, 61, 110)",
+      "usage": "Warna teks judul agar kontras dan terbaca jelas di atas background Light Blue / White"
     }
   }
 }

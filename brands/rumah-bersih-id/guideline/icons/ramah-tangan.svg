@@ -1,10 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 60" width="200" height="60">
-  <rect width="200" height="60" rx="12" fill="#0F9D58"/>
-  <g fill="#FFFFFF">
+  <rect width="200" height="60" rx="12" fill="#1E88E5"/>
+  <g>
     <circle cx="32" cy="30" r="14" fill="#FFFFFF"/>
-    <!-- Gentle hands icon -->
-    <path d="M26 30c2-3 5-4 7-2l3 3c1 1 2 2 3 2" stroke="#0F9D58" stroke-width="2" fill="none" stroke-linecap="round"/>
-    <text x="54" y="27" font-family="Montserrat, Arial, sans-serif" font-size="12" font-weight="900" fill="#FFFFFF">LEMBUT DI TANGAN</text>
-    <text x="54" y="43" font-family="Inter, Arial, sans-serif" font-size="10" font-weight="600" fill="#E8F5E9">Formula Asam Amino APG</text>
+    <path d="M26 30c2-3 5-4 7-2l3 3c1 1 2 2 3 2" stroke="#1E88E5" stroke-width="2" fill="none" stroke-linecap="round"/>
+    <text x="54" y="27" font-family="Poppins, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#FFFFFF">LEMBUT DI TANGAN</text>
+    <text x="54" y="43" font-family="Poppins, Arial, sans-serif" font-size="10" font-weight="400" fill="#E6F4FF">Formula Asam Amino APG</text>
   </g>
 </svg>
